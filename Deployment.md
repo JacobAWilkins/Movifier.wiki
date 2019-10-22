@@ -1,5 +1,3 @@
-## Deployment Instructions
-
 #### Online
 http://jacobwilkins.pythonanywhere.com/home
 #### Localhost
